@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TravelBloom</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    /* Add your CSS styling here or link to a separate CSS file */
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    .navbar {
+      background-color: #0077b6;
+      color: white;
+      padding: 10px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .search-bar input, .search-bar button {
+      padding: 5px;
+      margin-right: 5px;
+    }
+    #searchResults {
+      padding: 20px;
+    }
+    .destination {
+      margin-bottom: 30px;
+    }
+    .destination img {
+      max-width: 300px;
+      display: block;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <div class="logo"><h1>TravelBloom</h1></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+      <div class="search-bar">
+        <input type="text" id="searchInput" placeholder="Search destinations...">
+        <button id="searchBtn">Search</button>
+        <button id="resetBtn">Clear</button>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Find the Place That Moves You</h1>
+    <p>TravelBloom curates destinations that match your spirit — whether you're chasing waves, wandering ancient paths, or seeking serenity in the unknown.</p>
+    <button>BOOK NOW</button>
+  </section>
+
+  <div id="searchResults"></div>
+
+  <script src="travel_recommendation.js"></script>
+</body>
+</html>
